@@ -797,6 +797,7 @@
 
 ## ai-agent 
 
+- [nikships/muse-cli](https://github.com/nikships/muse-cli) - CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.
 - [octelium/cordium](https://github.com/octelium/cordium) - Open-source, general-purpose sandbox platform for devs and AI agents that provides identity-based secure access to infrastructure without credentials.
 - [folke/zaly](https://github.com/folke/zaly) - Code your coding agent
 - [memodb-io/Acontext](https://github.com/memodb-io/Acontext) - Agent Skills as a Memory Layer
@@ -1248,6 +1249,7 @@
 
 ## automation 
 
+- [nikships/muse-cli](https://github.com/nikships/muse-cli) - CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) - Computer use CLI for AI agents
 - [PipedreamHQ/pipedream](https://github.com/PipedreamHQ/pipedream) - Connect APIs, remarkably fast.  Free for developers.
 - [getopenpost/openpost](https://github.com/getopenpost/openpost) - Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.
@@ -1937,6 +1939,7 @@
 
 ## chatbot 
 
+- [nikships/muse-cli](https://github.com/nikships/muse-cli) - CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.
 - [NethermindEth/nine](https://github.com/NethermindEth/nine) - Distributed AI agents that work everywhere with no-code UI
 - [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) - Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google An
 - [chatboxai/chatbox](https://github.com/chatboxai/chatbox) - Powerful AI Client
@@ -2233,6 +2236,7 @@
 
 ## cli 
 
+- [nikships/muse-cli](https://github.com/nikships/muse-cli) - CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
 - [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) - A real browser inside your terminal
 - [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) - Computer use CLI for AI agents
@@ -2704,6 +2708,7 @@
 
 ## command-line 
 
+- [nikships/muse-cli](https://github.com/nikships/muse-cli) - CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.
 - [sorairolake/qrtool](https://github.com/sorairolake/qrtool) - A command-line utility for encoding and decoding QR code
 - [tailcallhq/forgecode](https://github.com/tailcallhq/forgecode) - AI enabled pair programmer for Claude, GPT, O Series, Grok, Deepseek, Gemini and 300+ models
 - [kimono-koans/httm](https://github.com/kimono-koans/httm) - Interactive, file-level Time Machine-like tool for ZFS/btrfs/nilfs2 (and even Time Machine and Restic backups!)
@@ -3669,6 +3674,7 @@
 
 ## developer-tools 
 
+- [nikships/muse-cli](https://github.com/nikships/muse-cli) - CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.
 - [samsar/attn](https://github.com/samsar/attn) - One home for all your coding agents
 - [kunobi-ninja/kache](https://github.com/kunobi-ninja/kache) - Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk
 - [githubnext/projections](https://github.com/githubnext/projections) - Review code changes (without reviewing code)
@@ -10711,6 +10717,10 @@
 
 ## others 
 
+- [a10y/rexrs](https://github.com/a10y/rexrs) - 
+- [meta/muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk) - Open source SDK to build Muse gadgets
+- [ana52070/museai-acp](https://github.com/ana52070/museai-acp) - ACP (Agent Client Protocol) adapter for Meta muse.ai personal agents - single process, no public tunnel, no headless browser
+- [anthropics/rattle](https://github.com/anthropics/rattle) - 
 - [anomalyco/thermite](https://github.com/anomalyco/thermite) - Infrastructure as code for agents
 - [anomalyco/crypt](https://github.com/anomalyco/crypt) - A local-first mail client: a server on each of your machines, any app as a window onto it.
 - [anomalyco/opencode-drive](https://github.com/anomalyco/opencode-drive) - 
@@ -11397,7 +11407,6 @@
 - [EpicGames/raddebugger](https://github.com/EpicGames/raddebugger) - A native, user-mode, multi-process, graphical debugger.
 - [mutagen-io/mutagen](https://github.com/mutagen-io/mutagen) - Fast file synchronization and network forwarding for remote development
 - [tokio-rs/tokio-metrics](https://github.com/tokio-rs/tokio-metrics) - Utilities for collecting metrics from a Tokio application
-- [arcadeai-labs/smithery-cli](https://github.com/arcadeai-labs/smithery-cli) - Install, manage and develop MCP servers and skills for agents
 - [kagisearch/kagimcp](https://github.com/kagisearch/kagimcp) - The Official Model Context Protocol (MCP) server for Kagi Search & other tools.
 - [monasticacademy/httptap](https://github.com/monasticacademy/httptap) - View HTTP/HTTPS requests made by any Linux program
 - [dtolnay/macro-string](https://github.com/dtolnay/macro-string) - Eager evaluation of macros like `concat!` and `env!`
@@ -15828,6 +15837,7 @@
 
 ## productivity 
 
+- [nikships/muse-cli](https://github.com/nikships/muse-cli) - CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.
 - [danielmiessler/LifeOS](https://github.com/danielmiessler/LifeOS) - ⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.
 - [rtk-ai/rtk](https://github.com/rtk-ai/rtk) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
@@ -16009,6 +16019,7 @@
 
 ## python 
 
+- [nikships/muse-cli](https://github.com/nikships/muse-cli) - CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.
 - [Nokse22/high-tide](https://github.com/Nokse22/high-tide) - Libadwaita TIDAL client for Linux
 - [ppmpreetham/BUI](https://github.com/ppmpreetham/BUI) - Blender's GPU Accelerated UI, Decoupled from it's original codebase. Supports Rust, Python, JS, Lua, Ruby, C & C++ and D. Twice as good as GPUI
 - [stealth-factory/opscope](https://github.com/stealth-factory/opscope) - Mission control for AI agents in your software factory: live terminal widgets for coding agents, PRs, CI and deploys.
@@ -17085,6 +17096,7 @@
 
 ## reverse-engineering 
 
+- [nikships/muse-cli](https://github.com/nikships/muse-cli) - CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.
 - [chris-ritsen/samsung-tv-root](https://github.com/chris-ritsen/samsung-tv-root) - Samsung Tizen root
 - [hack-different/apple-knowledge](https://github.com/hack-different/apple-knowledge) - A collection of reverse engineered Apple things, as well as a machine-readable database of Apple hardware
 - [albertan017/LLM4Decompile](https://github.com/albertan017/LLM4Decompile) - Reverse Engineering: Decompiling Binary Code with Large Language Models
@@ -18681,6 +18693,7 @@
 
 ## terminal 
 
+- [nikships/muse-cli](https://github.com/nikships/muse-cli) - CLI for your personal muse.ai AI agent: chat, side chats, feed, goals, ideas, and sessions from the terminal. No browser needed.
 - [samsar/attn](https://github.com/samsar/attn) - One home for all your coding agents
 - [zenbu-labs/terminal-browser](https://github.com/zenbu-labs/terminal-browser) - A real browser inside your terminal
 - [masegraye/tono](https://github.com/masegraye/tono) - An opinionated Rex client for Omarchy.
