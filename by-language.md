@@ -1202,6 +1202,7 @@
 
 ## CSS 
 
+- [anomalyco/blood-watch](https://github.com/anomalyco/blood-watch) - Track public Blood repositories on GitHub. Written in Blood.
 - [AbdelStark/awesome-jepa](https://github.com/AbdelStark/awesome-jepa) - Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-supervised learning
 - [duxlabs-dev/dux-plugin-registry](https://github.com/duxlabs-dev/dux-plugin-registry) - Official and third party plugins and themes for Dux Shell
 - [vinceliuice/WhiteSur-gtk-theme](https://github.com/vinceliuice/WhiteSur-gtk-theme) - MacOS like theme for all gtk based desktops
@@ -2552,7 +2553,7 @@
 - [mingrammer/cfmt](https://github.com/mingrammer/cfmt) - :art: Contextual fmt inspired by bootstrap color classes
 - [fnproject/fn](https://github.com/fnproject/fn) - The container native, cloud agnostic serverless platform.
 - [robpike/ivy](https://github.com/robpike/ivy) - ivy, an APL-like calculator
-- [google/go-github](https://github.com/google/go-github) - Go library for accessing the GitHub v3 API
+- [google/go-github](https://github.com/google/go-github) - ARCHIVED: Go library for accessing the GitHub v3 API
 - [dreadl0ck/zeus](https://github.com/dreadl0ck/zeus) - An Electrifying Build System
 - [omio-labs/myke](https://github.com/omio-labs/myke) - make with yaml: development tasks made simple with golang, yaml and many ingredients
 - [tj/mmake](https://github.com/tj/mmake) - Modern Make
@@ -3861,7 +3862,7 @@
 - [LiCybora/NanoDefenderFirefox](https://github.com/LiCybora/NanoDefenderFirefox) - An anti-adblock defuser for uBlock Origin on Firefox
 - [itsecurityco/to-google-translate](https://github.com/itsecurityco/to-google-translate) - Highlight text on a web page and send it to Google Translate
 - [codeforequity-at/botium-speech-processing](https://github.com/codeforequity-at/botium-speech-processing) - Botium Speech Processing
-- [smallbets/userbase](https://github.com/smallbets/userbase) - Create secure and private web apps using only static JavaScript, HTML, and CSS.
+- [dvassallo/userbase](https://github.com/dvassallo/userbase) - Create secure and private web apps using only static JavaScript, HTML, and CSS.
 - [WebReflection/essential-md](https://github.com/WebReflection/essential-md) - An essential markdown-like utility for console logs
 - [oldweb-today/netcapsule](https://github.com/oldweb-today/netcapsule) - Browse old web pages the old way with virtual browsers in the browser
 - [fazo96/ipfs-drive](https://github.com/fazo96/ipfs-drive) - in browser file manager for IPFS
@@ -4317,7 +4318,7 @@
 
 ## Kotlin 
 
-- [CIS-C0/RFSentinel](https://github.com/CIS-C0/RFSentinel) - RF Sentinel (RFSentinel): free, open-source police detector app for Android. Spots police body cams, Flock ALPR cameras, AirTag trackers, Remote ID drones, smart glasses and fake cell towers from Blue
+- [CIS-C0/RFSentinel](https://github.com/CIS-C0/RFSentinel) - RF Sentinel (RFSentinel): free, open-source police detector app for Android. Spots body cams, patrol-car routers, e-ticket printers, Flock ALPR cameras, police radios, traffic light preemption, tracke
 - [masegraye/tono](https://github.com/masegraye/tono) - An opinionated Rex client for Omarchy.
 - [ephraimduncan/hackertube.tv](https://github.com/ephraimduncan/hackertube.tv) - HackerTube for Android TV: the videos Hacker News recommends, played in the YouTube app on your TV.
 - [shulhi/rexling](https://github.com/shulhi/rexling) - Unoffical Rex client for Android
@@ -6072,7 +6073,7 @@
 - [ActiveInferenceInstitute/Active_InferAnts](https://github.com/ActiveInferenceInstitute/Active_InferAnts) - Multi-language Active Inference framework combining ant-colony-optimization-inspired multi-agent simulation with variational message passing, implemented across 50 programming languages for research a
 - [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) - τ-Bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
 - [spcl/graph-of-thoughts](https://github.com/spcl/graph-of-thoughts) - Official Implementation of "Graph of Thoughts: Solving Elaborate Problems with Large Language Models"
-- [ActiveInferenceInstitute/Generalized_Notation_Notation](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation) - Methods for specifying, checking, typing, rendering, executing, analyzing, and visualizing state space models, for Active Inference and Beyond.
+- [ActiveInferenceInstitute/Generalized_Notation_Notation](https://github.com/ActiveInferenceInstitute/Generalized_Notation_Notation) - Generalized Notation Notation (GNN): a human-readable, machine-parsable Markdown notation for Active Inference and other state-space models, with tools to validate, render, run, analyze, and publish t
 - [skypilot-org/skypilot](https://github.com/skypilot-org/skypilot) - The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster.
 - [getzep/graphiti](https://github.com/getzep/graphiti) - Build Real-Time Knowledge Graphs for AI Agents
 - [topoteretes/cognee](https://github.com/topoteretes/cognee) - Cognee: AI Memory for Agents
@@ -6222,7 +6223,7 @@
 - [Eigenwise/atomic-agents](https://github.com/Eigenwise/atomic-agents) - Building AI agents, atomically
 - [circlemind-ai/fast-graphrag](https://github.com/circlemind-ai/fast-graphrag) - RAG that intelligently adapts to your use case, data, and queries
 - [D-Star-AI/dsRAG](https://github.com/D-Star-AI/dsRAG) - High-performance retrieval engine for unstructured data
-- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use) - Stealth browser infrastructure for AI agents.
 - [THUDM/WebRL](https://github.com/THUDM/WebRL) - Building Open LLM Web Agents with Self-Evolving Online Curriculum RL
 - [ReactiveX/RxPY](https://github.com/ReactiveX/RxPY) - ReactiveX for Python
 - [Integuru-AI/Integuru](https://github.com/Integuru-AI/Integuru) - Integuru builds customer-permissioned API integrations for platforms without open APIs, in minutes. This repo is the 2024 v0 prototype. Use the new CLI: npm install -g integuru
@@ -7408,6 +7409,8 @@
 
 ## Rust 
 
+- [anomalyco/darkline](https://github.com/anomalyco/darkline) - Darkline: a free, native PDF reader and editor
+- [boxd-sh/virtax](https://github.com/boxd-sh/virtax) - Fast microVMs with orchestration, storage and networking under one API.
 - [spiritledsoftware/neopane](https://github.com/spiritledsoftware/neopane) - One Neovim, every window a real terminal pane: Neovim splits as Rex, tmux, zellij and herdr panes, shared across terminals.
 - [nesszer/linear-cli](https://github.com/nesszer/linear-cli) - A powerful CLI for Linear.app built with Rust
 - [hackrdotsh/rexia](https://github.com/hackrdotsh/rexia) - GPUI Rex client for Linux
@@ -8401,7 +8404,7 @@
 - [femtovg/femtovg](https://github.com/femtovg/femtovg) - Antialiased 2D vector drawing library written in Rust
 - [knadh/dictpress](https://github.com/knadh/dictpress) - A stand-alone web server application for building and publishing full fledged dictionary websites and APIs for any language.
 - [mozilla/sccache](https://github.com/mozilla/sccache) - Sccache is a ccache-like tool. It is used as a compiler wrapper and avoids compilation when possible. Sccache has the capability to utilize caching in remote storage environments, including various cl
-- [patrickdevivo/askgit](https://github.com/patrickdevivo/askgit) - Query local Git history with SQL
+- [patrickdevivo/askgit](https://github.com/patrickdevivo/askgit) - Query local Git history, diffs, blame, and files with DuckDB SQL
 - [sidkshatriya/rd](https://github.com/sidkshatriya/rd) - rd is a record/replay debugger written in rust
 - [liljencrantz/crush](https://github.com/liljencrantz/crush) - Crush is a command line shell that is also a powerful modern programming language.
 - [ms-jpq/sad](https://github.com/ms-jpq/sad) - CLI search and replace | Space Age seD
